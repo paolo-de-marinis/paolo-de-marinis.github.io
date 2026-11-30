@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "status": "verified",
   "url": "https://paolo-de-marinis.github.io/",
-  "auditedAt": "2026-11-23T16:06:34.614Z",
-  "commit": "71161ba14b07eb7dd50ea354bec1ef59c5005efd",
-  "runUrl": "https://github.com/paolo-de-marinis/paolo-de-marinis.github.io/actions/runs/45212552980",
+  "auditedAt": "2026-11-30T17:01:56.932Z",
+  "commit": "9628484687f1380a9a5b872a68017e7b834a9486",
+  "runUrl": "https://github.com/paolo-de-marinis/paolo-de-marinis.github.io/actions/runs/46468583326",
   "lighthouseVersion": "13.0.1",
   "profiles": {
     "mobile": {
-      "performance": 99,
+      "performance": 88,
       "accessibility": 100,
       "bestPractices": 100,
       "seo": 100
